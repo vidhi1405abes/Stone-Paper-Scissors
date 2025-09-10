@@ -1,0 +1,100 @@
+.container{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height:100vh;
+    gap:20px;
+}
+.heading{
+    font-size:40px;
+    font-weight: bold;
+    color:white;
+}
+.heading span{
+    color:aquamarine;
+}
+.choices{
+    background-color: rgb(28, 47, 47);
+    font-size: 20px;
+    color:white;
+    height:280px;
+    width:300px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    
+    gap:40px;
+    
+}
+.choices span{
+    color:grey;
+}
+.choices .result{
+    color:aquamarine;
+    font-size: 30px;
+    font-weight: bold;
+}
+.choices .choose{
+    font-size:20px;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+}
+.buttons{
+    display: flex;
+    gap:10px;
+}
+.buttons .stone{
+    height:40px;
+    width:90px;
+    background-color: rgb(28, 47, 47);
+    color:aquamarine;
+    font-size: 20px;
+    font-weight:bold;
+    border-radius: 20px;
+    cursor:pointer;
+}
+.buttons .paper{
+    height:40px;
+    width:90px;
+    background-color: rgb(28, 47, 47);
+    color:aquamarine;
+    font-size: 20px;
+    font-weight:bold;
+    border-radius: 20px;
+    cursor:pointer;
+}
+.buttons .Scissors{
+    height:40px;
+    width:100px;
+    background-color: rgb(28, 47, 47);
+    color:aquamarine;
+    font-size: 20px;
+    font-weight:bold;
+    border-radius: 20px;
+    cursor:pointer;
+}
+.reset{
+    height:40px;
+    width:90px;
+    background-color: rgb(28, 47, 47);
+    color:aquamarine;
+    font-size: 20px;
+    font-weight:bold;
+    border-radius: 20px;
+    cursor:pointer;
+}
+.initial p{
+    color:red;
+}
+.change{
+     height:40px;
+    width:90px;
+    background-color:red;
+    color:aquamarine;
+    font-size: 20px;
+    font-weight:bold;
+    border-radius: 20px;
+    cursor:pointer;
+}
